@@ -39,13 +39,13 @@ Exploratory Data Analysis of Amazon sales data using Python, Pandas, Matplotlib 
 ![Monthly Revenue](Images/monthly_sales_distribution.png)
 
 ### 2. Category-wise Sales
-![Category Sales](Images/category_wise_sales.png)
+![Category Sales](Images/Category_wise_sales_distribution.png)
 
 ### 3. State-wise Orders
-![State Orders](Images/Top_5_state.png)
+![State Orders](Images/Top_5_states.png)
 
 ### 4. Category-wise Cancellation
-![Cancellation](Images/cancellation.png)
+![Cancellation](Images/Cancellation_rate.png)
 
 ## Limitations
 - Customer reviews are unavailable, limiting customer sentiment analysis.
