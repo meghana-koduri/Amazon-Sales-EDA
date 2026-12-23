@@ -20,10 +20,11 @@ Exploratory Data Analysis of Amazon sales data using Python, Pandas, Matplotlib 
 - Identified outliers.
 
 ## Key Findings
-- T-shirts contribute approximately 50% of revenue.
-- T-shirts and Shirts together contribute over 75%.
-- Maharashtra and Karnataka are the top-performing states.
-- T-shirts and Shirts have cancellation rates of approximately 14.5%.
+- T-shirts contribute about 50% of the total revenue, while T-shirts and Shirts together contribute over 75%.
+- Revenue decreased by approximately 20% from April to June (June has one missing day).
+- Maharashtra (17%) and Karnataka (13.5%) are the top-performing states in terms of orders.
+- T-shirts and Shirts have the highest cancellation rates, at approximately 14.5%.
+- Around 99% of orders are placed by individual customers.
 
 ## Tools Used
 - Python
